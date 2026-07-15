@@ -1,0 +1,11 @@
+# Vivado 
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+.Xil/
+.runs/
+.cache/
+.sim/
+*.bak
